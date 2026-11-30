@@ -75,3 +75,6 @@ line(250,340,250,360);
 fill(#DBBE16);
 stroke(0);
 ellipse(200,180,30,15);
+
+//add on
+save("game_character.png");
