@@ -36,7 +36,7 @@ triangle(47, 290, 153, 290, 100, 365);
 ellipse(76, 280, 60, 60);
 ellipse(124, 280, 60, 60);
 
-//bottom right chess piece pawn
+//My icon 
 fill(245);
 
 // 1. Base
@@ -60,3 +60,6 @@ noFill();
 stroke(120);
 strokeWeight(2);
 ellipse(300, 258, 44, 44);
+
+//save sketch
+save("arcade_icons.png");
