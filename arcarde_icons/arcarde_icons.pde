@@ -35,3 +35,28 @@ fill(255, 0, 0);
 triangle(47, 290, 153, 290, 100, 365);
 ellipse(76, 280, 60, 60);
 ellipse(124, 280, 60, 60);
+
+//bottom right chess piece pawn
+fill(245);
+
+// 1. Base
+ellipse(300, 360, 110, 24);
+
+// 2–3. Tapered body
+triangle(284, 300, 316, 300, 335, 350);
+triangle(284, 300, 335, 350, 265, 350);
+
+// 4. Neck
+rect(291, 274, 18, 32);
+
+// 5. Collar
+ellipse(300, 300, 42, 12);
+
+// 6. Head
+ellipse(300, 258, 44, 44);
+
+// 7. Head outline
+noFill();
+stroke(120);
+strokeWeight(2);
+ellipse(300, 258, 44, 44);
