@@ -28,3 +28,10 @@ ellipse(318, 85, 26, 32);
 fill(0, 0, 255);
 ellipse(288, 90, 12, 14);
 ellipse(324, 90, 12, 14);
+
+// Heart power-up
+noStroke();
+fill(255, 0, 0);
+triangle(47, 290, 153, 290, 100, 365);
+ellipse(76, 280, 60, 60);
+ellipse(124, 280, 60, 60);
