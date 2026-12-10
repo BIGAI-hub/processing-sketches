@@ -1,6 +1,6 @@
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
-// By: Joshua Jackson
+// By: Joshua 
 
 size(400, 400);
 background(0);
